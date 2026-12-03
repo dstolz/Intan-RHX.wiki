@@ -1,0 +1,1 @@
+This wiki covers only what the lab version (v2.4.0, based on Intan RHX 3.5.2) adds. For everything else, see the **[Intan RHX User Guide on Intan's downloads page](https://www.intantech.com/downloads.html?tabSelect=Software&yPos=0)**.
