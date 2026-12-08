@@ -18,6 +18,17 @@ These work with `get` and `set` like any other setting, and they are saved in se
 | `AudioToneMinFrequencyHertz` | 100 to 12000 |
 | `AudioToneMaxFrequencyHertz` | 100 to 12000 |
 
+**Common reference** (global; see [Common reference](Common-Reference)):
+
+| Setting | Values |
+|---|---|
+| `CommonReferenceDisplayEnabled` | `True` or `False` (display only) |
+| `CommonReferenceSaveEnabled` | `True` or `False` (changes recorded data; only while stopped, and without the confirmation the program's window asks for) |
+| `CommonReferenceScope` | `All` or `Port` |
+| `CommonReferenceMethod` | `Average` or `Median` |
+
+While `CommonReferenceSaveEnabled` is `True`, `CommonReferenceScope` and `CommonReferenceMethod` can only be changed while stopped.
+
 **Digital lines** (one per digital input or output; put the channel name in front, as for other channel settings):
 
 | Setting | Values |

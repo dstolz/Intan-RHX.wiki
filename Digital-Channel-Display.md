@@ -8,20 +8,24 @@ The controller's digital inputs and outputs often carry the events of an experim
 
 ## Setting it up
 
-Choose **Display > Digital Channel Display...**. The window lists every digital input and output on the controller, with its name and color.
+Open the **Digital** tab of the control panel (second row of tabs). **Display > Digital Channel Display** also takes you there. The tab lists every digital input and output on the controller, with its name and color.
 
-![The Digital Channel Display window](images/digital-channel-display-dialog.png)
+![The Digital tab of the control panel](images/digital-tab.png)
+
+*Set up as for the picture at the top of this page: lines 1 to 6 as blocks, onset and offset markers on Stim (DIGITAL-IN-03), and shading on InTrial (DIGITAL-IN-04).*
 
 For each line you can set:
 
 | Column | Choices | What it does |
 |---|---|---|
-| **Plot Style** | **Line** or **Block** | **Line** is Intan's original step plot. **Block** fills the trace with a solid bar while the line is active, and draws a faint line through the middle of the trace the rest of the time. **All Line** and **All Block** set every line at once. |
+| **Style** | **Line** or **Block** | **Line** is Intan's original step plot. **Block** fills the trace with a solid bar while the line is active, and draws a faint line through the middle of the trace the rest of the time. **All Line** and **All Block** set every line at once. |
 | **Invert** | on or off | For lines that are active when **low**. Blocks, markers and shading then follow the low state. A Line-style trace still shows the real levels. An inverted line's name gets a **~** in front of it in the display. |
-| **Overlay Markers** | **None**, **Onset**, **Offset**, **Onset and Offset** | Draws a vertical line, in the digital line's color, across **every** plot in every column each time the line turns on, off, or both. |
-| **Shade Active** | on or off | Tints **every** plot in the line's color while the line is active. |
+| **Markers** | **None**, **Onset**, **Offset**, **Both** | Draws a vertical line, in the digital line's color, across **every** plot in every column each time the line turns on, off, or both. |
+| **Shade** | on or off | Tints **every** plot in the line's color while the line is active. |
 
-Click **Apply** to see the result while keeping the window open, or **OK** to apply and close.
+Each change shows up in the display straight away. There is nothing to apply or close, and you can make changes while the controller is running or recording.
+
+> **Earlier versions** (2.1 to 2.4) had these options in a separate **Digital Channel Display** window with **Apply** and **OK** buttons. The options and what they do are the same.
 
 ## Things to know
 

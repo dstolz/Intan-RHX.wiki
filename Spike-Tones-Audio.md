@@ -31,4 +31,4 @@ Pitches are spread evenly from the lowest to the highest, in port and channel or
 
 ---
 
-**Next:** [Digital channel display](Digital-Channel-Display)
+**Next:** [Common reference](Common-Reference)

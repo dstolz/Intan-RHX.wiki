@@ -4,6 +4,23 @@ The lab version number is shown in the title bar. All versions are based on Inta
 
 **Minor** numbers (2.**1**.0, 2.**2**.0, ...) go up for new features or changed behavior. **Patch** numbers (2.4.**1**, ...) go up for fixes and cosmetic changes.
 
+## 2.6.0 (6 December 2026)
+
+- **Common reference** on a new **Reference** tab: subtract the average or median of the enabled channels, from all ports together or from each port separately. **Show in waveform display** changes only what you see; **Apply to saved data** changes the recorded data. → [Common reference](Common-Reference)
+- A note in the status bar shows while the common reference is on.
+
+## 2.5.0 (6 December 2026)
+
+- New **Recent** tab on the control panel for loading recent settings files, with the same **Rescan Ports Before Loading** and **Start Recording After Loading** options as the File menu. → [The Recent tab](Settings-Files-and-Starting-a-Session#the-recent-tab)
+- The **Digital Channel Display** window is replaced by a **Digital** tab. Changes take effect straight away. **Display > Digital Channel Display** opens the tab. → [Digital channel display](Digital-Channel-Display)
+- The control panel tabs are now in two rows.
+- The Recent Settings list keeps nine files instead of ten.
+
+## 2.4.1 (3 December 2026)
+
+- Fixed: dragging a settings file, probe map or Spike Scope file onto a window while running could stop the run with a *Software Buffer Overrun* error. Files dropped while running are now ignored. → [Settings files](Settings-Files-and-Starting-a-Session#saving-settings-while-running)
+- Fixed: leaving the Digital Channel Display window, the About box or an error message open during a run could cause a *Software Buffer Overrun* error.
+
 ## 2.4.0 (3 December 2026)
 
 - Automatic units can use **neighboring probe sites** from the probe map, with **Neighbors** and **Max Distance** options. → [Automatic unit sorting](Automatic-Unit-Sorting#using-neighboring-sites)

@@ -1,6 +1,6 @@
 # Intan RHX: lab version
 
-This wiki covers **the lab's version of the Intan RHX software**. It is Intan's program with a set of added features for running experiments: faster session setup, automatic spike thresholds, sorting spikes into units while you record, spike-tone audio, and clearer digital channel displays.
+This wiki covers **the lab's version of the Intan RHX software**. It is Intan's program with a set of added features for running experiments: faster session setup, automatic spike thresholds, sorting spikes into units while you record, spike-tone audio, a common reference, and clearer digital channel displays.
 
 > ## 📘 Start with Intan's user guide
 >
@@ -13,7 +13,7 @@ This wiki covers **the lab's version of the Intan RHX software**. It is Intan's 
 
 ## Which version am I running?
 
-The version number is at the end of the program name in the title bar. This wiki describes **v2.4.0**.
+The version number is at the end of the program name in the title bar. This wiki describes **v2.6.0**.
 
 ![Title bar showing the lab version number](images/title-bar-version.png)
 
@@ -25,7 +25,7 @@ If your title bar shows a lower number, some features on these pages will be mis
 
 | Feature | What it does for you | Page |
 |---|---|---|
-| **Recent Settings** | Load one of your last ten settings files straight from the File menu. Optionally rescan the headstage ports first, and start recording as soon as the file loads. | [Settings files and starting a session](Settings-Files-and-Starting-a-Session) |
+| **Recent Settings** | Load one of your last nine settings files from the File menu or the **Recent** tab. Optionally rescan the headstage ports first, and start recording as soon as the file loads. | [Settings files and starting a session](Settings-Files-and-Starting-a-Session) |
 | **Settings files with a headstage missing** | A settings file still loads when a headstage is unplugged. Its settings for that headstage are applied when the headstage is connected and the ports are rescanned. The warning message is shorter and easier to read. | [Settings files and starting a session](Settings-Files-and-Starting-a-Session#loading-a-settings-file-when-a-headstage-isnt-connected) |
 | **Save settings while recording** | **File > Save Settings** now works while the controller is running or recording. | [Settings files and starting a session](Settings-Files-and-Starting-a-Session#saving-settings-while-running) |
 | **Automatic thresholds** | Sets each channel's spike detection threshold from its own noise level, and keeps it updated while you record. | [Spike detection thresholds](Spike-Detection-Thresholds) |
@@ -35,7 +35,8 @@ If your title bar shows a lower number, some features on these pages will be mis
 | **Colored spike rasters** | Spike ticks in the main display take the color of their unit. | [Automatic unit sorting](Automatic-Unit-Sorting#unit-colors-in-the-main-display) |
 | **ISI and PSTH by unit** | Show the ISI histogram or PSTH for one unit instead of all the spikes on a channel. | [ISI and PSTH by unit](ISI-and-PSTH-by-Unit) |
 | **Spike Tones audio** | Hear a short tone for every spike, with a different pitch for each channel, so you can listen to many channels at once. | [Spike Tones audio](Spike-Tones-Audio) |
-| **Digital channel display** | Draw digital inputs as solid blocks, invert them, and mark their on/off times across all the waveforms. | [Digital channel display](Digital-Channel-Display) |
+| **Common reference** | Subtract the average or median of the enabled channels to remove noise they share: in the display only, or in the recorded data too. | [Common reference](Common-Reference) |
+| **Digital channel display** | Draw digital inputs as solid blocks, invert them, and mark their on/off times across all the waveforms, from the **Digital** tab. | [Digital channel display](Digital-Channel-Display) |
 
 Smaller changes and fixes are listed on [Version history](Version-History).
 
@@ -43,8 +44,9 @@ Smaller changes and fixes are listed on [Version history](Version-History).
 
 Most of the new tools only change **what you see and hear**. They don't change what is recorded.
 
-- **Display and listening only:** unit boxes, automatic units, colored rasters, ISI and PSTH unit selection, Spike Tones audio, and the digital channel display. Your data files are identical with these tools on or off.
+- **Display and listening only:** unit boxes, automatic units, colored rasters, ISI and PSTH unit selection, Spike Tones audio, the digital channel display, and the common reference with only **Show in waveform display** on. Your data files are identical with these tools on or off.
 - **These change real settings:** automatic thresholds, and a manual threshold applied to all channels, set each channel's actual spike detection threshold. These thresholds go into a recording's spike events when you save them, and into the spike data sent to remote-control software, just as thresholds you type by hand do.
+- **This changes the recorded data:** the common reference with **Apply to saved data** on. The saved waveforms and spikes are referenced, and the unreferenced signals are not kept. See [Common reference](Common-Reference).
 - **This starts a recording:** **Start Recording After Loading** starts recording for you, the same as clicking **Record**.
 
 [What is saved where](What-Is-Saved-Where) lists which of the new settings go into your settings file, which are remembered on the computer, and which last only until you close the program.
@@ -57,9 +59,10 @@ Most of the new tools only change **what you see and hear**. They don't change w
 4. [Automatic unit sorting](Automatic-Unit-Sorting)
 5. [ISI and PSTH by unit](ISI-and-PSTH-by-Unit)
 6. [Spike Tones audio](Spike-Tones-Audio)
-7. [Digital channel display](Digital-Channel-Display)
-8. [What is saved where](What-Is-Saved-Where)
-9. [Remote control commands](Remote-Control-Commands): for people who write experiment scripts
-10. [Version history](Version-History)
+7. [Common reference](Common-Reference)
+8. [Digital channel display](Digital-Channel-Display)
+9. [What is saved where](What-Is-Saved-Where)
+10. [Remote control commands](Remote-Control-Commands): for people who write experiment scripts
+11. [Version history](Version-History)
 
 The screenshots in this wiki come from playing back the SUBJ-ID-1171 session recorded on 1 December 2026 (64 channels on port A, 25 kHz) in **Data File Playback** mode.
