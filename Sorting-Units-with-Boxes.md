@@ -4,9 +4,9 @@ A channel often picks up more than one neuron. The Spike Scope's **Unit Discrimi
 
 This is a viewing aid while you record. It doesn't change spike detection, audio, remote-control output, or anything in your data files.
 
-![Unit boxes on channel A-032 of the SUBJ-ID-1171 recording](images/spike-scope-unit-boxes.png)
+![Unit boxes on channel A-028 of the SUBJ-ID-1170 recording](images/spike-scope-unit-boxes.png)
 
-*Channel A-032, SUBJ-ID-1171, 1 Dec 2026. Unit 1 (yellow) is defined by two boxes: one on the trough and one on the positive peak that follows it. Unit 2 (green) has one box catching the rarer, larger spikes. Spikes that fit neither are drawn in dim gray. The counts above the traces (U1: 16, U2: 5, Unsorted: 29) are for the spikes currently shown.*
+*Channel A-028, SUBJ-ID-1170, 7 Dec 2026. Unit 1 (yellow) has two boxes, one on the deepest part of the trough and one on the positive peak, so it takes the larger spikes. Unit 2 (green) has two boxes just above and below those, on a shallower trough (mostly hidden under the traces) and a lower peak, so it takes the smaller spikes. Spikes that fit neither are drawn in dim gray. The counts above the traces (U1: 28, U2: 20, Unsorted: 2) are for the spikes currently shown. Splitting spikes by size like this is a judgment call: the [automatic sorter](Automatic-Unit-Sorting) finds a single unit on this channel.*
 
 ## How a spike is assigned
 

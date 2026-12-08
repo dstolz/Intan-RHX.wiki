@@ -10,13 +10,13 @@ The **ISI** (inter-spike interval histogram) and **PSTH** (peri-stimulus time hi
 
 Units come from the Spike Scope, either from [unit boxes](Sorting-Units-with-Boxes) or from an [automatic unit model](Automatic-Unit-Sorting). Each unit is shown with its color swatch in the dropdown, and the histogram is drawn in that color.
 
-![ISI histogram of unit 2 on channel A-032](images/isi-by-unit.png)
+![ISI histogram of unit 2 on channel A-020](images/isi-by-unit.png)
 
-*ISI histogram for unit 2 (green) on channel A-032, SUBJ-ID-1171, 1 Dec 2026, sorted by an automatic model. The peak at 5–10 ms suggests this neuron fires in short bursts.*
+*ISI histogram for unit 2 (green) on channel A-020, SUBJ-ID-1170, 7 Dec 2026, sorted by an automatic model: 1,421 intervals from the whole 3-minute session, an average rate of 7.7 spikes per second. Intervals of 10–30 ms are the most common, with a long tail of longer ones.*
 
-![PSTH of unit 2 on channel A-032, triggered on the Stim line](images/psth-by-unit.png)
+![PSTH of unit 2 on channel A-020, triggered on the Stim line](images/psth-by-unit.png)
 
-*PSTH for the same unit, triggered on the rising edge of the Stim line (DIGITAL-IN-03). Raster dots and histogram bars are drawn in the unit's color.*
+*PSTH for the same unit, triggered on the rising edge of the Stim line (DIGITAL-IN-03), from all 10 trials of the session in 20 ms bins. Raster dots and histogram bars are drawn in the unit's color.*
 
 ## How it behaves
 
@@ -28,7 +28,7 @@ Units come from the Spike Scope, either from [unit boxes](Sorting-Units-with-Box
 
 When you click **Save Data**, the files say which spikes they contain:
 
-- The plot title, and therefore the PNG screen capture, includes the unit, for example **A-032 - Unit 2**.
+- The plot title, and therefore the PNG screen capture, includes the unit, for example **A-020 - Unit 2**.
 - MATLAB (.mat) files contain an extra text field, `unit`, such as `'Unit 2'` or `'All Spikes'`.
 - In CSV files, the column headers end with the unit in parentheses.
 - In the PSTH's MATLAB file, the trial raster still holds 0s and 1s, now for the selected unit only.

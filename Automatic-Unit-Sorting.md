@@ -4,9 +4,9 @@ Instead of [drawing boxes](Sorting-Units-with-Boxes), you can let the Spike Scop
 
 > **A monitoring aid, not spike sorting for analysis.** Automatic units help you see, during an experiment, whether a channel has one neuron or several and how each one responds. They are deliberately simple and fast. Use your usual offline spike sorting for anything you publish. Automatic units never change spike detection, audio, remote-control output, or your data files, and they aren't saved.
 
-![Automatic units on channel A-032 of the SUBJ-ID-1171 recording](images/automatic-units.png)
+![Automatic units on channel A-020 of the SUBJ-ID-1170 recording](images/automatic-units.png)
 
-*Channel A-032, SUBJ-ID-1171, 1 Dec 2026, after training. The model found two units: unit 2 (green) is the channel's main neuron, and unit 1 (yellow) is a sharper waveform with a positive peak before the trough. The scatter plot on the right shows the same spikes as points: each unit forms its own cloud. The model also uses neighboring sites A-035 and A-039 from the probe map. The dotted outlines are the channel's unit boxes, which aren't used while a model is active.*
+*Channel A-020, SUBJ-ID-1170, 7 Dec 2026, after training with **Units** set to **Auto**. The model found two units: unit 1 (yellow) is a large spike with a trough near −220 µV and a broad positive peak, and unit 2 (green) is a smaller, more frequent spike. In the scatter plot on the right, each unit forms its own cloud. The second status line shows that two neighboring sites from the probe map, A-023 and A-019, were tried and left out because they pick up too little of these spikes. The voltage scale is set to 500 µV so that the large unit fits.*
 
 ## Training a channel
 
@@ -14,7 +14,7 @@ Instead of [drawing boxes](Sorting-Units-with-Boxes), you can let the Spike Scop
 2. Open the Spike Scope (**Tools > Spike Scope**) and choose the channel. Check that its threshold is where you want it first (see [Spike detection thresholds](Spike-Detection-Thresholds)); the model is built from the spikes that threshold detects.
 3. In **Automatic Units**, click **Train**.
 
-The status line under the buttons shows progress, such as **collecting spikes: 212 / 1500**, then **fitting 303 spikes**. Training uses up to 1,500 spikes, starting with the last 10 seconds of spikes already in memory. On a slowly firing channel it doesn't wait for all 1,500: it fits as soon as it has 300 spikes and 30 seconds of data, or 150 spikes after two minutes. If a channel has fewer than that after five minutes, training stops with **training failed: too few spikes**.
+The status line under the buttons shows progress, such as **Collecting spikes: 212 / 1500**, then **fitting 300 spikes**. Training uses up to 1,500 spikes, starting with the last 10 seconds of spikes already in memory. On a slowly firing channel it doesn't wait for all 1,500: it fits as soon as it has 300 spikes and 30 seconds of data, or 150 spikes after two minutes. If a channel has fewer than that after five minutes, training stops with **training failed: too few spikes**.
 
 While collecting, the button reads **Cancel**. Once a model exists it reads **Retrain**. When you retrain, the old model stays in use until the new one is ready, and units that are still there keep their numbers and colors.
 
@@ -24,12 +24,12 @@ You can train several channels: switch the Spike Scope to the next channel and c
 
 The status line then reads, for example:
 
-**Active: 2 units, 0% unsorted (now 1%), from 303 spikes [0.35 ms/s]**
+**Active: 2 units, 0% unsorted (now 1%), from 300 spikes [0.15 ms/s]**
 
 - **2 units**: how many units were found (at most four, in the usual colors: 1 yellow, 2 green, 3 cyan, 4 magenta).
 - **0% unsorted**: the share of the training spikes that belonged to no unit. **(now 1%)** is the same share for recent spikes.
-- **from 303 spikes**: how many spikes the model was built from.
-- **[0.35 ms/s]**: how much computer time sorting uses, in milliseconds per second of data. It stays small.
+- **from 300 spikes**: how many spikes the model was built from.
+- **[0.15 ms/s]**: how much computer time sorting uses, in milliseconds per second of data. It stays small.
 
 Spikes that belong to no unit are drawn gray. Spikes far from every group are left unsorted rather than forced into the nearest unit.
 
@@ -61,7 +61,7 @@ For this to work:
 
 Neighbors are the closest **enabled** sites on the same page of the probe map. A neighbor that doesn't actually pick up the channel's spikes (they're less than a quarter as large there) is left out automatically when the model is fitted.
 
-The second status line shows which channels are used, for example **Channels: A-032 + A-035, A-039**, or why none were added: **no probe map loaded**, **channel is not in the probe map**, or **no enabled sites within the maximum distance**.
+The second status line shows which channels are used, for example **Channels: A-028 + A-021, A-025**, or why none were added: **no probe map loaded**, **channel is not in the probe map**, or **no enabled sites within the maximum distance**.
 
 ## When to retrain
 
@@ -73,7 +73,7 @@ A model is fixed once trained. If the electrode drifts or you change the thresho
 
 ![The out-of-date warning after the threshold was changed](images/automatic-units-out-of-date.png)
 
-*Channel A-032 after its threshold was moved from −57 µV (when the model was trained) to −80 µV.*
+*Channel A-020 after its threshold was moved from −79 µV (when the model was trained) to −110 µV.*
 
 When you see it, click **Retrain**.
 
@@ -85,7 +85,7 @@ With **Color Rasters** checked, the spike raster ticks in the main display take 
 
 ![Spike raster ticks colored by unit](images/colored-spike-rasters.png)
 
-*SUBJ-ID-1171, 1 Dec 2026. A-011 and A-012 have models; A-003 doesn't. The shaded stretch is a trial (see [Digital channel display](Digital-Channel-Display)).*
+*SUBJ-ID-1170, 7 Dec 2026, display triggered on the Stim line. A-020 and A-042 have models; A-023 and A-041 don't. On A-020, ticks of unit 1 are yellow and ticks of unit 2 are green; A-042's model has a single unit (yellow). On A-041 the ticks keep the channel's own color. The shaded stretch is a trial, and the green vertical lines mark the stimulus turning on and off (see [Digital channel display](Digital-Channel-Display)).*
 
 | Tick color | Meaning |
 |---|---|

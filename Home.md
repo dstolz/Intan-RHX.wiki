@@ -8,8 +8,8 @@ This wiki covers **the lab's version of the Intan RHX software**. It is Intan's 
 >
 > Everything Intan's program does also works the same way in this version: connecting a controller, the main display, filters, impedance testing, recording, file formats, triggered recording, stimulation, the Spike Scope, ISI and PSTH tools, and remote control. **This wiki doesn't repeat any of that.** It only describes what is new or different here, and it points to the relevant section of Intan's guide where that helps.
 
-![The main window playing back the SUBJ-ID-1171 recording from 1 December 2026](images/main-window-overview.png)
-*The main window playing back the SUBJ-ID-1171 recording from 1 December 2026. The behavior lines at the top are drawn as solid blocks. The trial line shades every plot while a trial runs, and green markers show when the stimulus turned on and off (here at about 245 and 750 ms). The control panel is open on the **Digital** tab, where these display options are set.*
+![The main window playing back the SUBJ-ID-1170 recording from 7 December 2026](images/main-window-overview.png)
+*The main window playing back the SUBJ-ID-1170 recording from 7 December 2026. The behavior lines at the top are drawn as solid blocks. The trial line shades every plot while a trial runs, and green markers show when the stimulus turned on and off. The display is triggered on the stimulus line, so the stimulus starts about 250 ms into the sweep. The control panel is open on the **Digital** tab, where these display options are set.*
 
 ## Which version am I running?
 
@@ -65,4 +65,4 @@ Most of the new tools only change **what you see and hear**. They don't change w
 10. [Remote control commands](Remote-Control-Commands): for people who write experiment scripts
 11. [Version history](Version-History)
 
-The screenshots in this wiki come from playing back the SUBJ-ID-1171 session recorded on 1 December 2026 (64 channels on port A, 25 kHz) in **Data File Playback** mode.
+The screenshots of recordings in this wiki come from playing back the SUBJ-ID-1170 session recorded on 7 December 2026 (a 64-channel headstage on port A, 25 kHz) in **Data File Playback** mode.

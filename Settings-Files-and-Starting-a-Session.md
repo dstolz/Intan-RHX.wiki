@@ -24,7 +24,7 @@ A settings file holds nearly every choice you make in the program: channel names
 - **Clear Recent Settings** empties the list. It doesn't delete any files.
 - The menu is unavailable while the controller is running. Stop first, then load.
 
-> **Tip: one settings file per animal.** A settings file also stores the recording file name and folder. If you keep one settings file per animal (for example `SUBJ-ID-1171_Intan_64ch_Rig3.xml`), choosing it from Recent Settings sets up the channels *and* the file name in one step. In the **Select File** dialog (see Intan's guide), turn on **Create new save directory with timestamp for each recording** so that each session gets its own folder.
+> **Tip: one settings file per animal.** A settings file also stores the recording file name and folder. If you keep one settings file per animal (for example `SUBJ-ID-1170_Intan_64ch_Rig3.xml`), choosing it from Recent Settings sets up the channels *and* the file name in one step. In the **Select File** dialog (see Intan's guide), turn on **Create new save directory with timestamp for each recording** so that each session gets its own folder.
 
 ## The Recent tab
 

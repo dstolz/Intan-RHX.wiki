@@ -4,7 +4,7 @@ The controller's digital inputs and outputs often carry the events of an experim
 
 ![Digital lines as blocks, with the InTrial line shading all plots and Stim onset and offset markers](images/digital-blocks-and-overlays.png)
 
-*SUBJ-ID-1171, 1 Dec 2026, display triggered on the Stim line. All six behavior lines are drawn as blocks. **InTrial** (yellow) shades every plot while a trial is running. **Stim** (green) draws a vertical marker across every plot when it turns on (at 250 ms) and off (at 750 ms).*
+*SUBJ-ID-1170, 7 Dec 2026, display triggered on the Stim line. All six behavior lines are drawn as blocks. **InTrial** (yellow) shades every plot while a trial is running. **Stim** (green) draws a vertical marker across every plot when it turns on (at about 250 ms) and off (at about 750 ms). The trial was still running for the whole sweep, so every plot is shaded.*
 
 ## Setting it up
 

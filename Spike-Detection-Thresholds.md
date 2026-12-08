@@ -4,9 +4,9 @@ Each amplifier channel has a spike detection threshold. When the filtered signal
 
 All the controls are in the Spike Scope (**Tools > Spike Scope**), under **Spike Detection Settings**.
 
-![Spike Scope with Auto Threshold on: SUBJ-ID-1171, 1 Dec 2026, channel A-032](images/spike-scope-auto-threshold.png)
+![Spike Scope with Auto Threshold on: SUBJ-ID-1170, 7 Dec 2026, channel A-028](images/spike-scope-auto-threshold.png)
 
-*Auto Threshold on channel A-032 of the SUBJ-ID-1171 recording. The noise level σ is 12 µV, so with k = 5 the threshold is set to −59 µV. The **Detection Threshold** box is greyed out because Auto Threshold is controlling it.*
+*Auto Threshold on channel A-028 of the SUBJ-ID-1170 recording. The noise level σ is about 13 µV, so with k = 5 the threshold is set to −64 µV. The **Detection Threshold** box is greyed out because Auto Threshold is controlling it.*
 
 ---
 
